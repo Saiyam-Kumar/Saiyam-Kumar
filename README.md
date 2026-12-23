@@ -16,9 +16,7 @@ Building practical full-stack applications, exploring Artificial Intelligence, e
 
 **Backend** — Node.js, Express.js, MongoDB, REST APIs
 
-**AI / ML** — Exploring Artificial Intelligence and Machine Learning
-
-**Tools** — Git, GitHub, VS Code, Vercel, MongoDB Atlas
+**Tools** — Git, GitHub, VS Code, Vercel, Render, MongoDB Atlas
 
 ## 🎯 Current Focus
 
