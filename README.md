@@ -22,7 +22,6 @@ Building practical full-stack applications, exploring Artificial Intelligence, e
 
 - Solved **700+ algorithmic problems** across coding platforms.
 - Developed multiple real-world full-stack applications.
-- Exploring Artificial Intelligence and Machine Learning.
 - Learning scalable backend development and system design.
 - Strengthening Data Structures, Algorithms, and core CS fundamentals.
 
