@@ -6,7 +6,7 @@
 
 I build real-world web applications and enjoy solving challenging algorithmic problems.
 
-[![Resume](https://img.shields.io/badge/RESUME-1F3A6E?style=for-the-badge)](https://drive.google.com/file/d/1kJtIUlVVk9sGh4yRPL-vaokDJ5G6IZB_/view)
+[![View CV](https://img.shields.io/badge/VIEW_CV-2EA44F?style=for-the-badge)](https://drive.google.com/file/d/1kJtIUlVVk9sGh4yRPL-vaokDJ5G6IZB_/view)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/saiyam-kumar/)
 [![Codolio](https://img.shields.io/badge/Codolio-F97316?style=for-the-badge)](https://codolio.com/profile/Saiyam_Kumar)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saiyamkumar08@gmail.com)
