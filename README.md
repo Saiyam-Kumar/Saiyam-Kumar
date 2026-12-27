@@ -12,7 +12,7 @@ I build real-world web applications and enjoy solving challenging algorithmic pr
 
 </div>
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
 <tr>
@@ -43,7 +43,7 @@ Track shared expenses and settle up with friends, with user accounts, cross-devi
 </tr>
 </table>
 
-## 💻 Tech Stack
+## Tech Stack
 
 | Area | Technologies &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
 |:--|:--|
@@ -53,13 +53,13 @@ Track shared expenses and settle up with friends, with user accounts, cross-devi
 | **Databases** | MongoDB, MySQL, Firebase Firestore |
 | **Tools** | Git, GitHub, Postman |
 
-## 🏆 Hackathons & Competitions
+## Hackathons & Competitions
 
-- 🥉 **2nd Runner-Up**, Cosmicathon, Thapar University
-- 🌍 **Selected at international level**, Innovik Hackathon, Indore
-- 🎖️ **3rd Place**, Chase the Code 2.0
+- **2nd Runner-Up**, Cosmicathon, Thapar University
+- **Selected at international level**, Innovik Hackathon, Indore
+- **3rd Place**, Chase the Code 2.0
 
-## ⚡ Coding Profiles
+## Coding Profiles
 
 <div align="center">
 
