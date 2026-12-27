@@ -2,18 +2,15 @@
 
 # Hi 👋, I'm Saiyam Kumar
 
-### Full-Stack Developer • Competitive Programmer • CSE Undergraduate
+**Full-Stack Developer &nbsp;•&nbsp; Competitive Programmer &nbsp;•&nbsp; CSE Undergraduate**
 
 I build real-world web applications and enjoy solving challenging algorithmic problems.
 
-[![View CV](https://img.shields.io/badge/VIEW_CV-2EA44F?style=for-the-badge)](https://drive.google.com/file/d/1kJtIUlVVk9sGh4yRPL-vaokDJ5G6IZB_/view)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/saiyam-kumar/)
-[![Codolio](https://img.shields.io/badge/Codolio-F97316?style=for-the-badge)](https://codolio.com/profile/Saiyam_Kumar)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saiyamkumar08@gmail.com)
+### [📄 Resume](https://drive.google.com/file/d/1kJtIUlVVk9sGh4yRPL-vaokDJ5G6IZB_/view) &nbsp;&nbsp;·&nbsp;&nbsp; [💼 LinkedIn](https://www.linkedin.com/in/saiyam-kumar/) &nbsp;&nbsp;·&nbsp;&nbsp; [📊 Codolio](https://codolio.com/profile/Saiyam_Kumar) &nbsp;&nbsp;·&nbsp;&nbsp; [✉️ Email](mailto:saiyamkumar08@gmail.com)
+
+`⚔️ LeetCode Knight 1900+` &nbsp; `🧩 700+ Problems Solved` &nbsp; `🏁 70+ Contests`
 
 </div>
-
----
 
 ## 🚀 Featured Projects
 
@@ -48,39 +45,28 @@ Track shared expenses and settle up with friends, with user accounts, cross-devi
 
 ## 💻 Tech Stack
 
-- **Languages:** C++, Java, JavaScript, Python
-- **Frontend:** HTML, CSS, Tailwind CSS, React, Vite
-- **Backend:** Node.js, Express.js, FastAPI, REST APIs
-- **Databases:** MongoDB, MySQL, Firebase Firestore
-- **Tools:** Git, GitHub, Postman, VS Code, Vercel
+| Area | Technologies |
+|:--|:--|
+| **Languages** | C++, Java, JavaScript |
+| **Frontend** | HTML, CSS, Tailwind CSS, React, Vite |
+| **Backend** | Node.js, Express.js, FastAPI, REST APIs |
+| **Databases** | MongoDB, MySQL, Firebase Firestore |
+| **Tools** | Git, GitHub, Postman |
 
-## 🏆 Achievements
+## 🏆 Hackathons & Competitions
 
-- **LeetCode Knight** with a 1900+ contest rating
-- **700+ problems** solved and **70+ contests** attended
-- **2nd Runner-Up**, Cosmicathon, Thapar University
-- **Selected at international level**, Innovik Hackathon, Indore
-- **3rd Place**, Chase the Code 2.0
-
-## 🎯 Current Focus
-
-- Building practical full-stack applications
-- Learning scalable backend development and system design
-- Strengthening DSA and core CS fundamentals
+- 🥉 **2nd Runner-Up**, Cosmicathon, Thapar University
+- 🌍 **Selected at international level**, Innovik Hackathon, Indore
+- 🎖️ **3rd Place**, Chase the Code 2.0
 
 ## ⚡ Coding Profiles
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Saiyam_Kumar/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Saiyam_Kumar.)
-[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/saiyam_kumar)
-[![AtCoder](https://img.shields.io/badge/AtCoder-222222?style=for-the-badge)](https://atcoder.jp/users/Saiyam_Kumar)
+**[LeetCode](https://leetcode.com/u/Saiyam_Kumar/)** &nbsp;•&nbsp; **[Codeforces](https://codeforces.com/profile/Saiyam_Kumar.)** &nbsp;•&nbsp; **[CodeChef](https://www.codechef.com/users/saiyam_kumar)** &nbsp;•&nbsp; **[AtCoder](https://atcoder.jp/users/Saiyam_Kumar)**
 
 ---
 
 *Build. Solve. Learn. Repeat.*
-
-⭐ Feel free to explore my repositories and connect with me!
 
 </div>
